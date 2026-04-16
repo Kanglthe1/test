@@ -1,0 +1,152 @@
+看IP：ip a
+cat /dev/null>xxx.log:清空日志内容
+一期
+
+**资源维护平台  http://172.16.120.229:10019/mcm/#/login/login   手机号：17760707466**
+
+4A账号：liyanjun2815  密码：LIyanjun2026#8   dulei1  DUlei2025#5  零信任：杜雷 17761242931
+
+网页4A：http://4a.hbtele.com/system-resource
+
+
+
+服务器-账号：tmn  密码：Z7lhb!@#           root    Flzx3qc!
+
+172.16.120.229、230、231、232、234、226、227、228       tmn   Y4yhl9t!
+
+&#x20;
+
+66服务器    密码：1qaz2wsx#EDC
+
+
+
+**nacos网址 172.16.120.229:18848/nacos**
+
+
+
+**mstsc全保远程连接172.16.120.233:6101账号：Administrator  密码：1qaz@WSX2**
+
+
+
+平台-http://172.23.240.141:10019/mcm/#/login/logins
+
+
+
+17760707466   验证码登录
+
+
+
+省vmware平台-https://172.16.254.30:443
+
+
+
+账号：lcmgr@VSPHERE.LOCAL  密码：lcmgR@2024
+
+
+
+市vmware平台-https://172.16.245.11:443
+
+
+
+账号：lcmgr@VSPHERE.LOCAL  密码：lcmgR@2024
+
+
+
+联润云阶资源池-172.17.0.10:9999
+
+
+
+账号：hefangzheng  密码：HBxj!@129
+
+
+
+华为FC资源池-https://172.16.245.109:8443
+
+
+
+账号：lcxunjian  密码：Lchao@2025
+
+
+
+&#x20;
+
+
+
+二期
+
+172.16.93.146、147、148、149、150、151、152、155、156、157、172.16.120.164   tmn   Y4yhl9t!
+
+服务器-账号：tmn  密码：Z7lhb!@#      账号：root  密码：Flzx3qc!
+
+
+
+
+
+网址-http://172.16.93.149:10019/mcm/#/login/login   账号：liyanjun  密码：lcyg2023.
+
+数据库（MySQL） ip:172.16.93.156   密码: Inspur@123
+
+
+
+http://172.16.93.149:8848/nacos/#/configurationManagementdatald=\&group=\&appName=nacos      账号：nacos     密码：Inspur123!
+
+
+
+远程mstsc:172.16.93.154:6101  Administrator / 1qaz@WSX2  二次验证:Admin   1qaz@WSX2
+
+河北电信多云管理平台:http://172.16.93.149:10019/mcm/#/login/login
+
+
+
+
+
+
+
+国信云
+
+先开启国信云VPN(Easy Connect)
+
+深信服VPN https://106.118.28.129:11450
+
+Easy账号：LC yunguan5     密码：YUNguan@0113
+
+
+
+网址 http://192.168.0.7:10019/mcm/#/login/login     账号：liyanjun  密码：lcyg2023.
+
+
+
+服务器     账号：tmn   密码：LClc@0926
+
+
+
+数据库（MySQL）  ip：192.168.0.20     密码: Inspur@123
+
+
+
+http://192.168.0.6:8848/nacos/index.html#/login    账号：nacos   密码：Inspur123!
+
+
+
+
+cat /dev/null >文件名  ：清空文件内容
+
+
+政务云
+
+ssh 服务器IP：跳转服务器 密码为Hbdx@2024
+
+VPN（aTrust) 账号liangyang 密码LIANGyang2025#6
+
+堡垒机(深信服）账号liangyang  密码  @Grt8z1=$p2
+
+云运维工作台网址 https://192.168.0.13:8001/yywops      账号：liyanjun  密码： 1qaz@WSX2
+
+
+
+服务器账号：root   密码：Hbdx@2024
+
+
+
+数据库（pagestoragesql）  ip：192.168.0.11  密码: 1qaz)P(O
+
